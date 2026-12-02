@@ -1,6 +1,6 @@
 # 国际版植物合集（Gardendless）
 
-将九株《植物大战僵尸 2》国际版植物整合为一个 JS Mod 包。合集包含实体框架和各植物机制、内容文件。1.3.47 已在 **PvZ2 Gardendless 0.16.31** 实测。
+将十株《植物大战僵尸 2》国际版植物整合为一个 JS Mod 包。合集包含实体框架和各植物机制、内容文件。1.3.50 已在 **PvZ2 Gardendless 0.16.31** 实测。
 
 ## 包含植物
 
@@ -15,19 +15,25 @@
 | 风滚草（Tumbleweed） | 1.0.5 |
 | 伏特龙草（Volt Snapdragon） | 0.1.0 |
 | 尖刺秋葵（Pokra） | 1.0.0 |
+| 石楠探索者（Heath Seeker） | 1.0.0 |
 
-实体框架版本 0.1.1。合集版本 1.3.47。
+实体框架版本 0.1.1。合集版本 1.3.50。
 
 ## 下载
 
-前往 [Releases](https://github.com/rxy355/pvz2-gardendless-international-plants/releases/latest) 查看版本说明，也可直接下载 [InternationalPlants-Gardendless-1.3.47.zip](https://github.com/rxy355/pvz2-gardendless-international-plants/releases/download/v1.3.47/InternationalPlants-Gardendless-1.3.47.zip)。
+前往 [Releases](https://github.com/rxy355/pvz2-gardendless-international-plants/releases/latest) 查看版本说明，也可直接下载 [InternationalPlants-Gardendless-1.3.50.zip](https://github.com/rxy355/pvz2-gardendless-international-plants/releases/download/v1.3.50/InternationalPlants-Gardendless-1.3.50.zip)。
 
 ## 安装
 
 1. 在 GP-Next 中按 **F9** 打开设置，在「实验性」选项中开启 **JS Modding**。
 2. 如果已安装合集植物的独立模组，请先停用旧机制包、旧内容包和单独安装的实体框架。
 3. 在 Mods 页面导入本合集 ZIP，启用「国际版植物合集」，然后重启游戏。
-4. 在沙盒选卡中即可使用九株植物。要在普通关卡使用，请先载入存档，在 F9 的合集控制面板中按需解锁，再重新进入关卡。已有解锁记录会继续沿用。
+4. 在沙盒选卡中即可使用十株植物。要在普通关卡使用，请先载入存档，在 F9 的合集控制面板中按需解锁，再重新进入关卡。已有解锁记录会继续沿用。
+
+## 更新日志
+
+- **1.3.50**：修复尖刺秋葵、石楠探索者和伏特龙草攻击搬运工小鬼掉落的帐篷，以及其他墓碑类障碍时，目标生命值被写成 NaN、变得不可摧毁的问题。
+- **1.3.49**：加入石楠探索者；修复与电能豌豆机枪射手等脚本实体 Mod 同时启用时的注册冲突。
 
 ## 植物说明
 
@@ -45,6 +51,8 @@
 
 - 尖刺秋葵死亡时会原地力竭，双刺错峰垂落。死亡动画结束时，整株随游戏通用死亡特效同步退场。
 
+- 石楠探索者使用国际版 13.5.2 的种子包、本体、三档飞镖、三种命中特效及 PAM 音效。初始为一级，消耗 125 阳光，首次冷却 10 秒，常规冷却 20 秒。种下后依次射出九枚追踪飞镖并退场。一级每枚最多命中三个不同目标，穿透伤害 190，末次伤害 560；刺矛薄荷分别加成 560、1290。可在 F9 的石楠探索者面板选择原版 1–10 级数值。
+
 ## 兼容性
 
-1.3.47 已在 **PvZ2 Gardendless 0.16.31** 实测。面向 0.16.15 的旧版仍可从历史 Release 下载。
+1.3.50 已在 **PvZ2 Gardendless 0.16.31** 实测。面向 0.16.15 的旧版仍可从历史 Release 下载。
