@@ -1,6 +1,6 @@
 # 国际版植物合集（Gardendless）
 
-将十株《植物大战僵尸 2》国际版植物整合为一个 JS Mod 包。合集包含实体框架和各植物机制、内容文件。1.3.51 已在 **PvZ2 Gardendless 0.16.31** 实测。
+将十株《植物大战僵尸 2》国际版植物整合为一个 JS Mod 包。合集包含实体框架和各植物机制、内容文件。1.3.52 已在 **PvZ2 Gardendless 0.16.31** 实测。
 
 ## 包含植物
 
@@ -17,11 +17,11 @@
 | 尖刺秋葵（Pokra） | 1.0.1 |
 | 石楠探索者（Heath Seeker） | 1.0.0 |
 
-实体框架版本 0.1.1。合集版本 1.3.51。
+实体框架版本 0.1.2。合集版本 1.3.52。
 
 ## 下载
 
-前往 [Releases](https://github.com/rxy355/pvz2-gardendless-international-plants/releases/latest) 查看版本说明，也可直接下载 [InternationalPlants-Gardendless-1.3.51.zip](https://github.com/rxy355/pvz2-gardendless-international-plants/releases/download/v1.3.51/InternationalPlants-Gardendless-1.3.51.zip)。
+前往 [Releases](https://github.com/rxy355/pvz2-gardendless-international-plants/releases/latest) 查看版本说明，也可直接下载 [InternationalPlants-Gardendless-1.3.52.zip](https://github.com/rxy355/pvz2-gardendless-international-plants/releases/download/v1.3.52/InternationalPlants-Gardendless-1.3.52.zip)。
 
 ## 安装
 
@@ -32,6 +32,7 @@
 
 ## 更新日志
 
+- **1.3.52**：修复十株植物的音效不受游戏控制的问题：音效音量改为跟随游戏的「音效」设置，调低或静音时同步生效。
 - **1.3.51**：修复尖刺秋葵的穿透尖刺（普通攻击和能量豆）击杀僵尸或其他目标后，命中特效出现在屏幕左侧的问题。
 - **1.3.50**：修复尖刺秋葵、石楠探索者和伏特龙草攻击搬运工小鬼掉落的帐篷，以及其他墓碑类障碍时，目标生命值被写成 NaN、变得不可摧毁的问题。
 - **1.3.49**：加入石楠探索者；修复与电能豌豆机枪射手等脚本实体 Mod 同时启用时的注册冲突。
@@ -56,4 +57,4 @@
 
 ## 兼容性
 
-1.3.51 已在 **PvZ2 Gardendless 0.16.31** 实测。面向 0.16.15 的旧版仍可从历史 Release 下载。
+1.3.52 已在 **PvZ2 Gardendless 0.16.31** 实测。面向 0.16.15 的旧版仍可从历史 Release 下载。
