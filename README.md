@@ -1,6 +1,6 @@
 # 国际版植物合集（Gardendless）
 
-将十株《植物大战僵尸 2》国际版植物整合为一个 JS Mod 包。合集包含实体框架和各植物机制、内容文件。1.3.50 已在 **PvZ2 Gardendless 0.16.31** 实测。
+将十株《植物大战僵尸 2》国际版植物整合为一个 JS Mod 包。合集包含实体框架和各植物机制、内容文件。1.3.51 已在 **PvZ2 Gardendless 0.16.31** 实测。
 
 ## 包含植物
 
@@ -14,14 +14,14 @@
 | 彩纸玉米炮（Corn-fetti Popper） | 1.1.0 |
 | 风滚草（Tumbleweed） | 1.0.5 |
 | 伏特龙草（Volt Snapdragon） | 0.1.0 |
-| 尖刺秋葵（Pokra） | 1.0.0 |
+| 尖刺秋葵（Pokra） | 1.0.1 |
 | 石楠探索者（Heath Seeker） | 1.0.0 |
 
-实体框架版本 0.1.1。合集版本 1.3.50。
+实体框架版本 0.1.1。合集版本 1.3.51。
 
 ## 下载
 
-前往 [Releases](https://github.com/rxy355/pvz2-gardendless-international-plants/releases/latest) 查看版本说明，也可直接下载 [InternationalPlants-Gardendless-1.3.50.zip](https://github.com/rxy355/pvz2-gardendless-international-plants/releases/download/v1.3.50/InternationalPlants-Gardendless-1.3.50.zip)。
+前往 [Releases](https://github.com/rxy355/pvz2-gardendless-international-plants/releases/latest) 查看版本说明，也可直接下载 [InternationalPlants-Gardendless-1.3.51.zip](https://github.com/rxy355/pvz2-gardendless-international-plants/releases/download/v1.3.51/InternationalPlants-Gardendless-1.3.51.zip)。
 
 ## 安装
 
@@ -32,6 +32,7 @@
 
 ## 更新日志
 
+- **1.3.51**：修复尖刺秋葵的穿透尖刺（普通攻击和能量豆）击杀僵尸或其他目标后，命中特效出现在屏幕左侧的问题。
 - **1.3.50**：修复尖刺秋葵、石楠探索者和伏特龙草攻击搬运工小鬼掉落的帐篷，以及其他墓碑类障碍时，目标生命值被写成 NaN、变得不可摧毁的问题。
 - **1.3.49**：加入石楠探索者；修复与电能豌豆机枪射手等脚本实体 Mod 同时启用时的注册冲突。
 
@@ -47,7 +48,7 @@
 
 - 伏特龙草接入闪电醋栗的原生连线。强化时普攻射程翻倍，普攻、连锁和能量豆伤害减半。断电不足 1.5 秒保留伤害档位。能量豆扩大为前方 6 列 × 3 行，每次命中使僵尸麻痹 0.25 秒。植株和攻击特效变红，红电击杀触发原生红色电击灰化。已在 Gardendless 0.16.31 实测。
 
-- 尖刺秋葵使用国际版 13.5.2 的动画、种子包图、特效和音效。近刺会从单刺加速至四连刺，随后发射一枚穿透尖刺。能量豆会连发三枚强化尖刺。近刺闪光按原版锚点出现在目标上，减速粒子随目标的位置和体型更新。
+- 尖刺秋葵使用国际版 13.5.2 的动画、种子包图、特效和音效。近刺会从单刺加速至四连刺，随后发射一枚穿透尖刺。能量豆会连发三枚强化尖刺。近刺闪光按原版锚点出现在目标上，减速粒子随目标的位置和体型更新。穿透尖刺的命中闪光同样以实际命中的目标为锚点，击杀目标时仍落在目标身上。
 
 - 尖刺秋葵死亡时会原地力竭，双刺错峰垂落。死亡动画结束时，整株随游戏通用死亡特效同步退场。
 
@@ -55,4 +56,4 @@
 
 ## 兼容性
 
-1.3.50 已在 **PvZ2 Gardendless 0.16.31** 实测。面向 0.16.15 的旧版仍可从历史 Release 下载。
+1.3.51 已在 **PvZ2 Gardendless 0.16.31** 实测。面向 0.16.15 的旧版仍可从历史 Release 下载。
